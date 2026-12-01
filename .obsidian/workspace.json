@@ -206,7 +206,7 @@
               "type": "backlink",
               "state": {
                 "file": "results.md",
-                "collapseAll": false,
+                "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
                 "showSearch": false,
@@ -238,7 +238,7 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "60c019b9ea5bef70",
+  "active": "6f182e788affdce6",
   "lastOpenFiles": [
     "ECE 610 symmetrical faults.md",
     "results.md",
