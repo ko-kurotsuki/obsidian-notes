@@ -11,10 +11,14 @@
             "id": "632e81ef75000ca6",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "battle sluts.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "battle sluts"
             }
           }
         ]
@@ -146,6 +150,7 @@
             "state": {
               "type": "backlink",
               "state": {
+                "file": "battle sluts.md",
                 "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -180,6 +185,7 @@
   },
   "active": "632e81ef75000ca6",
   "lastOpenFiles": [
+    "battle sluts.md",
     "obsidian notes/coya fill outs/weekly waifu and perks/week 61 ranma 1 2.md",
     "obsidian notes/coya fill outs/castor girl.md",
     "obsidian notes/earthrealm/harold war/Earthrelm_hearold war.md",
@@ -207,7 +213,6 @@
     "obsidian notes/coya fill outs/valkarke squadmaster.md",
     "obsidian notes/coya fill outs/your assassins' guild.md",
     "obsidian notes/coya fill outs/warlock coven.md",
-    "obsidian notes/coya fill outs/a new elemental.md",
     "obsidian notes/weekly waifu pics/Aqua.png",
     "obsidian notes/weekly waifu pics",
     "obsidian notes/weekly waifu picks",
