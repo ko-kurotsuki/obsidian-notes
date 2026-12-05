@@ -100,3 +100,20 @@ Energy blasts, force fields, constructs of all shapes and sizes, all driven by w
 Biomancy [3]
 You possess the power to alter living creatures, be it cosmetically or functionally, even apply magical traits or abilities.
 You may also create new living creatures should you wish to do so, in any form you wish for them to take.
+Geas [2]
+You possess the ability to bend and manipulate the minds of others in anyway that you wish.
+You may modify thoughts, memories, and even personality. Place subconscious commands, or even control their body against their will.
+
+Waifu 2 [4]
+You may have a multitude of waifu, for all of your polygamist desires.
+Additional waifu can and will enter your life as your desires would suggest.
+Harem [2]
+Something about you now draws attractive members of your preferred sex to you. Creating your own harem would be as easy as asking
+Friendship 1 [1]
+You may bring a number of companions with you into your demiplane, you must be able to specifically identify so called friends, not necessarily by name.
+Any personal benefits you possess may be granted to your friends at no extra cost. You may decide which benefits to grant and in what fashion.
+You possess the power to grant friendship benefits to others, however doing so is strenous.
+
+Guidance 1 [4]
+An enchanted and indestructible book containing untold amounts of information and arcane guidance. An ultimate encyclopedia, which also provides guidance in any path you wish to take. Halves the time it takes you to reach ascension.
+Hard to lose, will always find its way back to its rightful owner.
