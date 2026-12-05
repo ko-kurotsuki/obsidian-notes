@@ -205,4 +205,14 @@ s2: ko
 queen 6/15 and SE 25 
 
 round  5
-spawn 4
+spawn 2 sgirls
+they and queen attack me
+
+me: 7+6=13
+yan:5+2 =7
+s1:3+1=4
+s2:4+1= 5
+queen: 10+7 =17
+
+me:4/11
+yan:5/6
