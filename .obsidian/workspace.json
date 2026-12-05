@@ -4,79 +4,20 @@
     "type": "split",
     "children": [
       {
-        "id": "a55c5e94733ee69a",
+        "id": "2c0bde1b545cf3e7",
         "type": "tabs",
         "children": [
           {
-            "id": "038320013c606db1",
+            "id": "632e81ef75000ca6",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "obsidian notes/coya fill outs/weekly waifu and perks/week 61 ranma 1 2.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "week 61 ranma 1 2"
-            }
-          },
-          {
-            "id": "60c019b9ea5bef70",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "obsidian notes/coya fill outs/magical realm.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "magical realm"
-            }
-          },
-          {
-            "id": "cd37529a65349d27",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "obsidian notes/earthrealm/harold war/Earthrelm_hearold war.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Earthrelm_hearold war"
-            }
-          },
-          {
-            "id": "a7f72e3c1a981ad2",
-            "type": "leaf",
-            "state": {
-              "type": "release-notes",
-              "state": {
-                "currentVersion": "1.15.1"
-              },
-              "icon": "lucide-book-up",
-              "title": "Release Notes 1.15.1"
-            }
-          },
-          {
-            "id": "27017ed341ddad4a",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "obsidian notes/coya fill outs/castor girl.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "castor girl"
+              "title": "New tab"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -205,7 +146,6 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "obsidian notes/coya fill outs/magical realm.md",
                 "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -238,10 +178,13 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "756d6df2b566fe94",
+  "active": "632e81ef75000ca6",
   "lastOpenFiles": [
-    "results.md",
+    "obsidian notes/coya fill outs/weekly waifu and perks/week 61 ranma 1 2.md",
+    "obsidian notes/coya fill outs/castor girl.md",
+    "obsidian notes/earthrealm/harold war/Earthrelm_hearold war.md",
     "obsidian notes/coya fill outs/magical realm.md",
+    "results.md",
     "ECE 610 symmetrical faults.md",
     "attachments/Pasted image 20261122212413.png",
     "attachments/Pasted image 20261122192209.png",
@@ -249,8 +192,6 @@
     "in stars and time.md",
     "fixing some shit on my truenass app.md",
     "obsidian notes/coya fill outs/weekly waifu and perks/week 48 seven deadly sins.md",
-    "obsidian notes/coya fill outs/weekly waifu and perks/week 61 ranma 1 2.md",
-    "obsidian notes/coya fill outs/castor girl.md",
     "obsidian notes/coya fill outs/goddess of the new world.md",
     "obsidian notes/coya fill outs/hentai nemisis v2.md",
     "obsidian notes/coya fill outs/kings suvinier.md",
@@ -267,7 +208,6 @@
     "obsidian notes/coya fill outs/your assassins' guild.md",
     "obsidian notes/coya fill outs/warlock coven.md",
     "obsidian notes/coya fill outs/a new elemental.md",
-    "obsidian notes/coya fill outs/archdemon of corruption.md",
     "obsidian notes/weekly waifu pics/Aqua.png",
     "obsidian notes/weekly waifu pics",
     "obsidian notes/weekly waifu picks",
