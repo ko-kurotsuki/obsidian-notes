@@ -105,8 +105,9 @@ me: 4/6
 add her to the harem
 
 
-BOSS
-1
+BOSS 1
+
+![[Pasted image 20261205054816.png]]
 Adyassa
 Race: Slime Queen
 Sexual Prowess: 10
@@ -119,6 +120,7 @@ Pervert Queen: Wherever a Slime Girl
 becomes unconscious reduce Adyassa's Sexual endurance by 1 until the battle ends and roll 1D6, on a roll of 4, 5 or 6 Adyassa receives 1 orgasm.
 Adyassa is a slime queen, she has the power to spawn an endlessly legion of loyal slime girls. Adyassa is quite the pervert and she greatly enjoys seeing her spawns being degraded, humiliated and fucked unconscious.
 
+![[Pasted image 20261205054845.png]]
 Slime Girl
 Race: Slime Girl
 Sexual Prowess: 1
@@ -216,3 +218,111 @@ queen: 10+7 =17
 
 me:4/11
 yan:5/6
+s1: ko roll 6
+s2: ko roll 5
+qeen: 7/15 SE 24
+
+round 6
+2 slime girls
+all attack me
+
+me: 5+6 =11
+yan:10+2=12
+s1:3+1 =4
+s2:3+1=4
+queen: 10+4= 14
+
+me: 5/12
+yan 5/6
+s1:ko  roll 6
+s2:ko roll 5
+queen 9/15 se 22
+
+round 7
+2 slime girls
+all attack me
+
+me:7+6=13
+yan 10+2= 12
+s1: 7+8:8
+s2: 8+1: 9
+queen: 7+10= 17
+
+me: 7/13
+yan5/16
+s1:ko
+s2:ko
+queen, 9/15 se 22
+
+round 8
+2 slime girls
+all attack me
+
+me: 7+6= 13
+yan: 11+2= 13
+s1: 7+1= 8
+s2 6+7=7
+queen: 2+10
+
+me: 8/14
+yan5/6
+s1: ko rol  5
+s2: ko roll 6
+queen 12/15 se 20 gained one extra cuz i rolled higher then her
+
+round 9
+2 slime girls
+all attack me
+
+me: 9+6=15
+yan: 7+2=9
+s1: 8+1=9
+s2: 8+19=9
+queen: 8+10= 18
+
+me: 11/15
+yan 5/6
+s1:ko roll 5
+s2:ko
+queen 13/15 se 19
+
+round 10
+2 slime girls 
+1 slime attacks yan
+quen and 1 sime attack me
+
+me: 5+6= 11
+yan 4+2=6
+s1: 2+1= 3
+s2: 9+1 =10
+queen: 7+10=117
+
+me: 13/16
+yan:5/6
+s1:Ko roll 4
+s2: 0/0
+queen: 14/15 se 18
+
+round 11
+3 slime girls
+s1 attack yan
+queen and s2 s3 attack me
+
+me: 8+6=14
+yan: 10+2: 12
+s1: 11+1=12
+s2:8+1= 9
+s3: 7+1=8
+queen: 6+10=14
+
+me: 16/16
+yan: 6/6
+s1:ko roll 5
+s2;ko roll 5
+s3:ko roll 6
+queen: 16/ 15 ko
+
+add slime queen to my harem. 
+
+
+
