@@ -103,3 +103,106 @@ her: 6/5 KO
 me: 4/6
 
 add her to the harem
+
+
+BOSS
+1
+Adyassa
+Race: Slime Queen
+Sexual Prowess: 10
+Sexual Endurance: 30
+Size/Tightness: 1
+Orgasm Limit: 15
+Spawn Slime Girl: Adyassa spawns 2
+Slime Girls at the beginning of each round, spawned Slime Girls count as Adyassa's minions.
+Pervert Queen: Wherever a Slime Girl
+becomes unconscious reduce Adyassa's Sexual endurance by 1 until the battle ends and roll 1D6, on a roll of 4, 5 or 6 Adyassa receives 1 orgasm.
+Adyassa is a slime queen, she has the power to spawn an endlessly legion of loyal slime girls. Adyassa is quite the pervert and she greatly enjoys seeing her spawns being degraded, humiliated and fucked unconscious.
+
+Slime Girl
+Race: Slime Girl
+Sexual Prowess: 1
+Sexual Endurance: 7
+Size/Tightness: 1
+Orgasm Limit: 0
+
+my side
+Yanmei
+Race: Human
+Sexual Prowess: 2
+Sexual Endurance: 10
+Size/Tightness: 2
+Orgasm Limit: 6
+Fuck Fu: Whenever Yanmei
+sexually assaults you, Yanmei rolls 3D6, instead of 2D6.
+
+round 1
+2 slime girls spawn
+the slim girls target 1 each
+and the queen targets me
+yan targets a slime girl:
+
+me: 6+6=9
+yan: 9+2= 11
+s1: 10+1=11
+s2: 4+1= 5
+queen: 3+10=13
+
+me: 2/7
+yan:0/6/
+s1: ko roll 5
+s2:ko roll5
+queen: 2/15,  and her SE is now 28
+
+round 2
+2 slime girls spawn
+they target 1 each and queen targets yan
+yan targets s2
+
+me: 8+6=14
+yan: 6+2=8
+s1: 6+1=7
+s2: 10+1=11
+queen:10+9=19
+
+me:2/8
+yan:2/6
+s1:ko roll 4
+s2:ko roll 2
+queen: 3/15 and  SE 27
+
+round 3
+2 slime girls spawn
+slimes target 1 each 
+queen targets yan
+
+me:6+6=12
+yan:10+2=12
+s1: 3+1 4
+s2: 10+1= 11
+queen: 7+10 =17
+
+me; 2/9
+yan: 4/6
+s1: ko roll 5
+s2: ko roll 5
+queen: 5/15 SE26
+
+round 4
+2 slime girls, both attack me
+queen attacks yan
+yan attacks slime 2
+me:6+6=12
+yan: 11+2= 13
+s1: 12+1=13
+s2 7+1=8 
+queen 7+10
+
+me: 3/10
+yan: 5/6
+s1: ko roll 6
+s2: ko
+queen 6/15 and SE 25 
+
+round  5
+spawn 4
