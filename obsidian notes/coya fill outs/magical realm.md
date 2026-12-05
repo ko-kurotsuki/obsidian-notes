@@ -76,3 +76,27 @@ Exceptional Materials [3]
 Organic and/or inorganic materials with strange properties? Properties which defy conventional physics, and which can only be described as surreal? Check.
 Fauna & Flora 1 [1]
 Pick any mixture of fauna and flora that you'd like for your demiplane, provided it currently exists in the world.
+
+Dungeons 1 [1]
+Your demiplane now possesses an assortment of ruins, caves, dungeons and so forth.
+There is treasure to be found if you're willing to look.
+
+Lifestyle Upgrade 2 [3]
+You now live like a king, in a mansion or a palace or a penthouse big enough to house dozens of people with room to spare.
+Your assets are now exceptional, providing you with an exceptionally high class income.
+
+Tongues [1]
+You may now comprehend and communicate in any human language, you are the ultimate polyglot.
+Memory [2]
+Your mind is enhanced with an eidetic memory. Never again will you forget your car keys.
+
+Elementalism 3 [3]
+You may control all seven of the offered elements.
+You may heal others of wounds and disease, restore their vitality, and even raise the dead back to life, should you desire to do so.
+Fire, water, air, earth, ice, electricity, or metal.
+Energy Manipulation [3] Searing, cutting, blunt, explosive,
+dense... you may conjure and control energy in any form you like.
+Energy blasts, force fields, constructs of all shapes and sizes, all driven by will and imagination.
+Biomancy [3]
+You possess the power to alter living creatures, be it cosmetically or functionally, even apply magical traits or abilities.
+You may also create new living creatures should you wish to do so, in any form you wish for them to take.
