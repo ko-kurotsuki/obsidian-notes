@@ -114,4 +114,6 @@ her: 10+5= 15
 
 she SA me for 3
 reduce her SP for the next roll and roll again
-her:
+her: 6+4= 10
+
+i loose
