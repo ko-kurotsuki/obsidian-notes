@@ -1615,7 +1615,9 @@ Vast: 24 hp
 - blaidd and gizzo are in castle highrock. its under invaton and has been heavily fortifited. 
 -  fates boundty has increased from 1000 to 3000, its 500 for blaidd, and 10,000 for aethusa. that is what offered by the fallstaffs
 - blaidd's bounty for the skull lord howerever is 1 mill gold
-- they go to the jade palace and the guards say lord gizzo offers a challange, if bliadd can beat the ooze titan by himself, he will re
+- they go to the jade palace and the guards say soulless gizzo offers a challange, if bliadd can beat the ooze titan by himself, he will reaknowlage blaidd as his master.  if he fails, he will instead acknolage hmself as his master.
+- the ooze titan will refect any melee attack.
+- soulless gizzo
 
 - -----------------------------
 
