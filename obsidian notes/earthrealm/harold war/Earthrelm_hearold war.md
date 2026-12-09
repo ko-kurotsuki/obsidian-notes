@@ -1618,7 +1618,8 @@ Vast: 24 hp
 - they go to the jade palace and the guards say soulless gizzo offers a challange, if bliadd can beat the ooze titan by himself, he will reaknowlage blaidd as his master.  if he fails, he will instead acknolage hmself as his master.
 - the ooze titan will refect any melee attack.
 - soulless gizzo
-- vice is the mirror image of 
+- vice is the mirror image of cornilaus, alabaster is the mirror of rykard, and perl is the mirror of vycera 
+- i found perl, but she released the heavenly frost on konosum to cause a distractil.
 
 - -----------------------------
 
