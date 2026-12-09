@@ -1620,6 +1620,16 @@ Vast: 24 hp
 - soulless gizzo
 - vice is the mirror image of cornilaus, alabaster is the mirror of rykard, and perl is the mirror of vycera 
 - i found perl, but she released the heavenly frost on konosum to cause a distractil.
+- we flash back for evereette, he is an old man, standing in the middle of the swamp. averal walks up to him as asks if he still remmebers his name.
+- the realm around evertte is fluctiating, as dregs of the void treathen to kill it. 
+- averal says  that  the realm is dying because of evertte.
+- evertte and cilryc tried to use everites haroldry to perserve the forest in the reposotry, but ended up overtaking the will of aethusa and her husk, and made everyone into blight. 
+- averal has a haroldry that allows him to resist
+- evertte asks what he wanted with putting everyone in the repostory. and aviral says he wants his moms love, and wanted to presever everyone in the repository for when she next awakend but she never did, and now he has picked apart her corpse and everyone one else. 
+- aveil wants everite to use his hearoldry to make it so he was never born.
+- to acomplish this, averial gives everette the starforged paracite of aethusa witch is the only thing allowing him to resist everttes uncontrollable hearoldry. averail dies from giving it up.
+- with his newfound powe he attempts to go back before the realm is destoryed. but his heardry makes him forget his perpose, and only asks for blaidd to be returned without being assmilated. he died and recovered 
+- everette has now recovered th
 
 - -----------------------------
 
