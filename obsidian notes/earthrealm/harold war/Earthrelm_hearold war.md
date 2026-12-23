@@ -1635,6 +1635,12 @@ Vast: 24 hp
 - they go back to the edge of the universe and talk. everette wants a place to belong with his family, and crossing out of the godhusk wont let him find that. he tries to persuide lizartho that being to gether can let them create a place for themselves. 
 - vycera is still wounded by castor's attakc, she is sealed up in ther throne room,
 - more her number of forces is unvirfiable but more come out of her realm every day. the women that she kidnapped are in her domain, and the blood elementals are born from them,, the realm impregnates them. . 45086 bone knights under the bone lord. luciaus is currently still comatose, veyscora damaged her soul. vycera's pregnay is a method she wants to use to recover form her damage. vycera took vesper's corpse, and is planning to bring back her lost family or consume her for power. maria fallstaff was sent to veyscora to try and broker a deal but has not been seen again. she wants to open up her realm and swallow all of earth realm, chaos realm, and the soul sphere. romainus thinks that destroying the realm tree, or by trying to command the souls in her realm to rebel.  vycera keeps the red shard of amon on herself, and its the most powerful one. 
+- perl and aethusa get into a bit of a catfight because perl is ragebaiting and aethusa sees that she is contorlled by romanius but knows she won't do anything to escape.
+- everette is going to cut open the god husk for lizartho, and baron radon breaks out from the time freeze. 
+- everette gathers more and more power, and suddenly gets a surge. this is due to the resonance blessing Everette to help him cut throught the god husk.
+- with a slash a crit and the bonus form the resonance, he cuts through. 
+- barron radon and his people go to xianxia world, the lizard peddler goes to erick super dungenon.
+- lizartho wants to walk out, but ask everette if we still doesn't want to go.
 
 - -----------------------------
 
