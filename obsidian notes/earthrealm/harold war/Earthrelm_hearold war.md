@@ -1633,7 +1633,8 @@ Vast: 24 hp
 ### Session 111
 - everette and lizartho fight, and it even crosses over to where aethusa is fighting koncosum. and everette even manages to slash the vail of reaily to reach there, 
 - they go back to the edge of the universe and talk. everette wants a place to belong with his family, and crossing out of the godhusk wont let him find that. he tries to persuide lizartho that being to gether can let them create a place for themselves. 
-- 
+- vycera is still wounded by castora's attakc, she is sealed up in ther throne room,
+- more her number of forces is unvirfiable but more come out of her realm every day. the women that she kidnapped are in her domain, and the blood . 45086bone knights under the bone lord.
 
 - -----------------------------
 
