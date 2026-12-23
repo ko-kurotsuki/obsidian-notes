@@ -1633,8 +1633,8 @@ Vast: 24 hp
 ### Session 111
 - everette and lizartho fight, and it even crosses over to where aethusa is fighting koncosum. and everette even manages to slash the vail of reaily to reach there, 
 - they go back to the edge of the universe and talk. everette wants a place to belong with his family, and crossing out of the godhusk wont let him find that. he tries to persuide lizartho that being to gether can let them create a place for themselves. 
-- vycera is still wounded by castora's attakc, she is sealed up in ther throne room,
-- more her number of forces is unvirfiable but more come out of her realm every day. the women that she kidnapped are in her domain, and the blood . 45086bone knights under the bone lord.
+- vycera is still wounded by castor's attakc, she is sealed up in ther throne room,
+- more her number of forces is unvirfiable but more come out of her realm every day. the women that she kidnapped are in her domain, and the blood elementals are born from them,, the realm impregnates them. . 45086 bone knights under the bone lord. luciaus is currently still comatose, veyscora damaged her soul. vycera's pregnay is a method she wants to use to recover form her damage. vycera took vesper's corpse, and is planning to bring back her lost family or consume her for power. maria fallstaff was sent to veyscora to try and broker a deal but has not been seen again. she wants to open up her realm and swallow all of earth realm, chaos realm, and the soul sphere. romainus thinks that destroying the realm tree, or by trying to command the souls in her realm to rebel.  vycera keeps the red shard of amon on herself, and its the most powerful one. 
 
 - -----------------------------
 
