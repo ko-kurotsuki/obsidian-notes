@@ -1644,7 +1644,8 @@ Vast: 24 hp
 - yuukio and evertte battle, he stikes into yuukio, and yuukio goes into it playfully atfrist but after being taken down by 10% form everette, yuukio gets surious
 - everette persuades yuukio  to let him stya, and yuukio then decides to leave out of the godhusk. with him, gone the resonance, dissapears, and due to that, there is no nexus point where castora accends to the resonance so her future is no longer garanteed, her life hangs in the balance by what we do.
 - everette is now the most powerful person with no one to hold him back. 
-- he goes and speaks with aethusa, and this time as her son.
+- he goes and speaks with aethusa, and this time as her son. he speaks
+- 
 
 - -----------------------------
 
