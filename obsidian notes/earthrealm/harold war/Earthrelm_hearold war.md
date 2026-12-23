@@ -1630,6 +1630,10 @@ Vast: 24 hp
 - to acomplish this, averial gives everette the starforged paracite of aethusa witch is the only thing allowing him to resist everttes uncontrollable hearoldry. averail dies from giving it up.
 - with his newfound powe he attempts to go back before the realm is destoryed. but his heardry makes him forget his perpose, and only asks for blaidd to be returned without being assmilated. he died and recovered 
 - everette has now recovered th
+### Session 111
+- everette and lizartho fight, and it even crosses over to where aethusa is fighting koncosum. and everette even manages to slash the vail of reaily to reach there, 
+- they go back to the edge of the universe and talk. everette wants a place to belong with his family, and crossing out of the godhusk wont let him find that. he tries to persuide lizartho that being to gether can let them create a place for themselves. 
+- 
 
 - -----------------------------
 
