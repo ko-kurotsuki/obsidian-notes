@@ -109,4 +109,114 @@ their three sizes are GG62, 39, 68
 # Personality
 Second verse, same as the first. This covers all their mental attitudes. Roll fer everything here, unless the race ya picked stops that.
 
-## affec
+## affection
+5 average
+
+## assertiveness
+`dice:1d10` average
+
+## clinginess
+`dice:1d10` less then average
+
+## fellowship
+5 average
+
+## fortitude
+`dice:1d10` above average pain tolerance
+
+## frugality
+`dice:1d10` how much they need to stay comfortable, crampped apartment
+
+## kindness
+`dice:1d10` high kindess
+
+## lawfullness
+`dice:1d10`+2 from centaur, 7, above average
+
+## libido
+how long it takes for them to get ready again
+`dice:1d10` instant recovery reroll2
+
+
+## lust
+how much they like my body
+5 average
+
+## love
+how much they like my personality
+`dice:1d10` 8 reroll3 the like my peronality 
+
+## loyalty
+`dice:1d10` extremely high
+
+## maternal instinct
+`dice:1d10`  reroll average.
+
+## mental turbualnce
+5 average
+
+## nastiness 
+how offten they insult or belittle people
+`dice:1d10` barrly
+
+## nerdiness
+how much they are into nerd culture
+`dice:1d10` like it
+
+## religion of choice
+`dice:1d14` they mayan pantheon
+
+## orthodoxy
+how strong is her belif in her religion
+`dice:1d10` agnostic
+
+## sexual dominance
+5 switch leaning sub
+
+## self confidence
+`dice:1d10` extremely high 
+
+## sociality 
+how outgoing are they
+`dice:1d10` solitude is really bad for them
+
+## stubborness
+`dice:1d10` belove average
+
+## temper
+howwuiccly they get anger
+`dice:1d10` reroll 4  resiliant 
+
+## work ethic
+`dice:1d10` whenever they are working time slows so they do it faster 
+
+## political belifs
+`dice: 1d12`reroll5. natinalist 
+`dice:1d12` communist
+
+## political fervor
+5 average
+
+## style
+`dice:1d10` casual loose clothing sweatpance and beanins
+
+## lewdness
+how much they talk and fantisize about lewd things
+`dice:1d10` above average
+
+## creativity
+`dice:1d10`reroll6  above average
+
+## eloquance
+how easy they are to understand and also how ince it is to listen to them talk
+`dice:1d10` reroll7 extremely easy
+
+## wit 
+5 average
+
+
+## sexual orientation
+5 streight
+
+## bravery
+`dice:1d10` almost neber push through their fears, they are really scared
