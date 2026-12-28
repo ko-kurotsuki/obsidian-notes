@@ -30,6 +30,7 @@ What kind of cup are we lookin' at here?
 ## Fertility
 5-60% chance of pregnancy
 
+
 ## Hair color
 `dice:1d6` "1"
 1 for head and tail hair 5 for horse fur
@@ -37,41 +38,42 @@ silver hair
 blond fur
 
 ## eye color
-`dice:d5`
+`dice:d5` 2
 green eyes
 
 ## skin color
-`dice:1d8` light pink 
+`dice:1d8`  3light pink 
 
 ## hair length
 5 shoulder length
 
 ## lip fullness
-5 average
 
+`dice:1d10` 9 extremely high, feels good to kiss and recive oral from
 ## squishiness
-5 average
 
+`dice:1d10`  7 avove avrage
 ## magic resistance
-`dice:d10` totally immune
+`dice:d10`  10totally immune
 
 ## beauty
-5 average
 
+`dice:1d10`  8 1 in a hundrad beauty
 ## stamina
-5 run minutes
 
+`dice:1d10` 6 run for a few minutes streight
 ## period cycle
 5 1 day a month
+ 8 1 day every eyear
 ## muscle mass
 5 thin as a rake
 
 ## pheromone vulnerability
-5 avergae
 
+`dice:1d10` 9 near immunity 
 ## pheromone production
-5 they dont smell great but perfume can fix that
 
+`dice:1d10` 6 they smell nice but still pretty normal
 ## height
 `dice:d36`  72 inches or 6 feet tall
 
@@ -88,4 +90,23 @@ green eyes
 ## hips (hip to waist ratio)
 5 1 to 0.75  = 68.25in
 
-`dice`
+their three sizes are GG62, 39, 68
+
+
+## smell
+`dice:1d10` avbove average sense of smell
+## vision
+5 average
+
+## hearing
+5 average
+`dice:1d10` they can hear the difference between two people breathing trough three concrete walls
+
+## ticklishness
+ 5 you have to want   to tickle them but its there
+ 
+
+# Personality
+Second verse, same as the first. This covers all their mental attitudes. Roll fer everything here, unless the race ya picked stops that.
+
+## affec
