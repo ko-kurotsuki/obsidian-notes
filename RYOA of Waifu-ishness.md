@@ -261,4 +261,38 @@ vore
 G `dice:1d10`
 R `dice:1d10`
 tails
-G
+G `dice:1d10`
+R `dice:1d10`
+
+secent play `dice:1d10`
+
+armpits
+G`dice:1d10`
+R`dice:1d10`
+
+feet `dice:1d10`
+
+dress up `dice:1d10`
+pregnancy `dice:1d10` reroll 8
+
+spanking
+G `dice:1d10`
+R `dice:1d10`
+
+whipping 
+G`dice:1d10`
+R `dice:1d10`
+light pain
+G `dice:1d10`
+R `dice:1d10`
+
+pet play 
+G `dice:1d10`
+R `dice:1d10`
+
+master slave
+G `dice:1d10`
+R `dice:1d10`
+
+
+# skills
