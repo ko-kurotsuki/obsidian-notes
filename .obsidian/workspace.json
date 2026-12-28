@@ -15,13 +15,29 @@
               "state": {
                 "file": "obsidian notes/earthrealm/harold war/Earthrelm_hearold war.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "Earthrelm_hearold war"
             }
+          },
+          {
+            "id": "f16310f8ebf45e1d",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.16.2"
+              },
+              "icon": "lucide-book-up",
+              "title": "Release Notes 1.16.2"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -183,7 +199,7 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "f2612ad6c1a80515",
+  "active": "f16310f8ebf45e1d",
   "lastOpenFiles": [
     "obsidian notes/earthrealm/nar makai/Earthrealm_ Nar Makai.md",
     "obsidian notes/earthrealm/Aela's Timeline.md",
