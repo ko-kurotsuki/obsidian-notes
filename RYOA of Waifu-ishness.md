@@ -220,3 +220,45 @@ how easy they are to understand and also how ince it is to listen to them talk
 
 ## bravery
 `dice:1d10` almost neber push through their fears, they are really scared
+
+
+# Kinks & Fetishes
+Here's the fun stuff. So, now ya get to decide how much you or yer partner are into certain things. Everything in this area functions on a D10 roll, and they all follow this pattern
+1 - Disgusted and enraged. They actively hate people who are into this kind of thing, and will feel physically ill if they see the act at all.
+2 - Turn off. Just the idea of doing or seeing this powers down their libido.
+3- Don't like it. It does nothing for them.
+4 - Will only indulge it very rarely, and only for people they're really into
+5- They're okay with it, but they'd never do it if they weren't asked.
+6 - It's not necessary to have it, but it can add a bit of flavour.
+7 - They enjoy it.
+8 - They love it
+9-70-80% of their sex and porn will involve this fetish
+10- Their sexuality revolves around this fetish, and it'll get them off in seconds.
+You may also have noticed a little G/R symbol on some of these. This means that you must roll for the fetish twice, once to see how much they like giving this, and again to see how much they like receiving it. For more abstract concepts like Excessive proportions, it's how much they'd want it to happen to a sexual partner versus how much they want it happening to them.
+
+oral
+G `dice:1d10`  
+R `dice:1d10`
+
+porn
+`dice:1d10`
+anal `dice:1d10`
+risky sex `dice:1d10`
+cuddles `dice:1d10`
+threeway `dice:1d10`
+growth
+g `dice:1d10`
+R `dice:1d10`
+
+furry
+`dice:1d10`
+
+excessive proportions
+G `dice:1d10`
+R `dice:1d10`
+
+vore
+G `dice:1d10`
+R `dice:1d10`
+tails
+G
