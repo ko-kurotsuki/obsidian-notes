@@ -46,4 +46,46 @@ green eyes
 ## hair length
 5 shoulder length
 
-lip fullness
+## lip fullness
+5 average
+
+## squishiness
+5 average
+
+## magic resistance
+`dice:d10` totally immune
+
+## beauty
+5 average
+
+## stamina
+5 run minutes
+
+## period cycle
+5 1 day a month
+## muscle mass
+5 thin as a rake
+
+## pheromone vulnerability
+5 avergae
+
+## pheromone production
+5 they dont smell great but perfume can fix that
+
+## height
+`dice:d36`  72 inches or 6 feet tall
+
+## age
+`dice:d20` she is 30 years old
+
+## curviness (band size)
+`dice: 27+d25` 52in band size
+
+## waist
+`dice:17+1d43` 39in waist 
+
+
+## hips (hip to waist ratio)
+5 1 to 0.75  = 68.25in
+
+`dice`
