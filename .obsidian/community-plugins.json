@@ -6,5 +6,6 @@
   "templater-obsidian",
   "dataview",
   "obsidian-meta-bind-plugin",
-  "js-engine"
+  "js-engine",
+  "obsidian-dice-roller"
 ]

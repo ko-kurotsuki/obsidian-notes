@@ -35,9 +35,26 @@
               "icon": "lucide-book-up",
               "title": "Release Notes 1.16.2"
             }
+          },
+          {
+            "id": "dc72611044546072",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "RYOA of Waifu-ishness.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "RYOA of Waifu-ishness"
+            }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -166,7 +183,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "obsidian notes/earthrealm/harold war/Earthrelm_hearold war.md",
+                "file": "RYOA of Waifu-ishness.md",
                 "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -177,6 +194,16 @@
               },
               "icon": "links-coming-in",
               "title": "Backlinks"
+            }
+          },
+          {
+            "id": "083eda6fc7b9ab3a",
+            "type": "leaf",
+            "state": {
+              "type": "DICE_ROLLER_VIEW",
+              "state": {},
+              "icon": "dices",
+              "title": "Dice Tray"
             }
           }
         ],
@@ -199,8 +226,9 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "f16310f8ebf45e1d",
+  "active": "dc72611044546072",
   "lastOpenFiles": [
+    "RYOA of Waifu-ishness.md",
     "obsidian notes/earthrealm/nar makai/Earthrealm_ Nar Makai.md",
     "obsidian notes/earthrealm/Aela's Timeline.md",
     "obsidian notes/earthrealm/Pasted image 20260518184805.png",
