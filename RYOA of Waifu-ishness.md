@@ -296,3 +296,76 @@ R `dice:1d10`
 
 
 # skills
+blowjob `dice:1d10`
+
+bondage skill `dice:1d10`
+cuddle ablity 5
+
+footjob skill `dice:1d10`
+
+titjob `dice:1d10`
+
+rimjob `dice:1d10`
+
+medium of choice `dice:1d20` film maker
+
+musical skill `dice:1d10`
+cooking skill `dice:1d10`
+
+computer skill `dice:1d10`
+engineering skill `dice:1d10`
+gameing `dice:1d10`
+housework `dice:1d10` -2 is 7
+
+combat skills `dice:1d10`
+medical trainnig `dice:1d10`
+partner skills `dice:1d10`
+
+parenting skills `dice:1d10`
+
+teaching skills `dice:1d10`
+
+
+# Specialty
+Alright, final leg now. So here's how this part works: Of all the D10's ya rolled, tally up all the tens ya ended up with and divide by two. The number y're left with is the number a' times you can roll to get this section's goodies. You'll be rolling a D20 to find out which options ya get, then just follow whatever it says from there.
+If ya don't like whatcha landed on, y'can pass, but ya won't get yer roll back. If y've already done what the section said to do, then ya have ta keep it. So if ya roll the "Inhuman skin colour" option, but ya already like yer charcters colour, ya can move on. But if ya roll it, then roll for a skin colour (let's say red) and decide ya don't like that, well then tough luck buddy boy.
+If ya roll something twice, it might let you do something new, but most of the time it just gives ya a chance to reroll if ya didn't like what ya rolled the first time.
+
+11/2 = 5 rounded down
+
+`dice:1d20`
+`dice:1d20`
+`dice:1d20`
+`dice:1d20`
+`dice:1d20`
+
+Multiple arms `dice:1d7` they have 4 arms
+
+shameless in seatileL they can be naked in public without any issue
+
+in human eye color `dice:10` gold eyes
+
+By the power of degeneracy
+If you rolled a 7 or more in the Kinks & Fetishes section for any of the impossible fetishes (Vore, Furry, Growth, etc), the character will now be able to make those fetishes a reality. Whether that's by turning people into a furry, becoming a futa, or just making a shockwave that doubles tit size around the globe.
+
+
+lactiation
+they produce milk while arroused
+
+
+Cost: D10
+Inhuman lower body
+So, this's a bit complex. Y'can only take the option if the race said fer ya ta take it, so move on if that ain't you. They gone? Sweet. Alright, here's how we're doin' this. Take the heightcha rolled, divide it by two. That's how tall yer characters upper body is now. Next, we've gotta figure out how long their new ass is. Stuff like Nagas and Centaurs have way longer asses than humans. So what yer rollin' for is the percentage of the upper body height that the ass is in length. So if yer character rolled a height a' 5'6", then half that should be 2'9", because they're a Naga. Ya followin'? From there, ya roll a 1, which means you got 150%, so yer snake tail is 150% of 2'9" (4'1.5"), giving the character a total length from head to tail tip of 6'10.5".
+
+she is 6ft, so her human half is 3 feet, and her horse half is 4.5 feet, her total hight would be 7.5 feet. or 7'6"
+Alternatively, y'don't have to roll this, and ye can just leave it at 150%. However, that won't count as rollin' a one for the specialty section.
+
+# stats
+
+interpret as dnd stats
+strength `dice:5d4`
+constitution `dice:5d4`
+dexterity `dice:5d4`
+charisma `dice:5d4`
+wisdom `dice:5d4`
+intelligence `dice:5d4`
